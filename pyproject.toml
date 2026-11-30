@@ -1,0 +1,16 @@
+[project]
+name = "multimodal-temporal-qa-framework"
+version = "1.0.0"
+description = "Production-grade video/multimodal annotation QA validator, risk-stratified batch sampler, and rubric change management framework."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

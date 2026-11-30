@@ -1,0 +1,743 @@
+{
+  "dataset_name": "multimodal-temporal-qa-sample-v1",
+  "rubric_version": "2.4.0",
+  "config": {
+    "min_duration_frames": 6,
+    "max_duration_frames": 900,
+    "boundary_tolerance_frames": 2,
+    "frame_alignment_epsilon_frames": 0.05,
+    "min_spatial_iou_match": 0.5,
+    "min_temporal_iou_match": 0.3,
+    "occlusion_gap_max_frames": 15,
+    "class_accuracy_gate": 0.98,
+    "boundary_compliance_gate": 0.95,
+    "rare_classes": [
+      "syringe_draw",
+      "pipette_dispense",
+      "emergency_stop"
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "clip_001_clean_kitchen",
+      "fps": 30.0,
+      "duration_frames": 600,
+      "hard_cuts": [240, 450],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "egocentric_kitchen",
+        "occlusion_ratio": 0.05,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_04",
+        "batch_index": 1
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_001_a",
+          "label": "pick_knife",
+          "track_id": "right_hand",
+          "start_frame": 30,
+          "end_frame": 96,
+          "start_time": 1.0,
+          "end_time": 3.2,
+          "bbox": [0.42, 0.38, 0.64, 0.72],
+          "occluded": false,
+          "occlusion_ratio": 0.0
+        },
+        {
+          "segment_id": "seg_001_b",
+          "label": "slice_vegetable",
+          "track_id": "right_hand",
+          "start_frame": 110,
+          "end_frame": 240,
+          "start_time": 3.6667,
+          "end_time": 8.0,
+          "bbox": [0.35, 0.40, 0.68, 0.78],
+          "occluded": false,
+          "occlusion_ratio": 0.04
+        },
+        {
+          "segment_id": "seg_001_c",
+          "label": "transfer_bowl",
+          "track_id": "right_hand",
+          "start_frame": 240,
+          "end_frame": 360,
+          "start_time": 8.0,
+          "end_time": 12.0,
+          "bbox": [0.22, 0.30, 0.55, 0.68],
+          "occluded": false,
+          "occlusion_ratio": 0.0
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_001_a",
+          "label": "pick_knife",
+          "track_id": "right_hand",
+          "start_frame": 30,
+          "end_frame": 95,
+          "bbox": [0.41, 0.37, 0.65, 0.73]
+        },
+        {
+          "segment_id": "gt_001_b",
+          "label": "slice_vegetable",
+          "track_id": "right_hand",
+          "start_frame": 111,
+          "end_frame": 240,
+          "bbox": [0.36, 0.41, 0.67, 0.77]
+        },
+        {
+          "segment_id": "gt_001_c",
+          "label": "transfer_bowl",
+          "track_id": "right_hand",
+          "start_frame": 240,
+          "end_frame": 359,
+          "bbox": [0.23, 0.31, 0.54, 0.67]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_002_cut_bridge_error",
+      "fps": 30.0,
+      "duration_frames": 480,
+      "hard_cuts": [150, 320],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "workshop_assembly",
+        "occlusion_ratio": 0.08,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_11",
+        "batch_index": 2
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_002_a",
+          "label": "tighten_bolt",
+          "track_id": "left_hand",
+          "start_frame": 110,
+          "end_frame": 195,
+          "start_time": 3.6667,
+          "end_time": 6.5,
+          "bbox": [0.30, 0.25, 0.62, 0.65],
+          "occluded": false,
+          "occlusion_ratio": 0.0
+        },
+        {
+          "segment_id": "seg_002_b",
+          "label": "inspect_housing",
+          "track_id": "left_hand",
+          "start_frame": 325,
+          "end_frame": 410,
+          "start_time": 10.8333,
+          "end_time": 13.6667,
+          "bbox": [0.28, 0.22, 0.58, 0.60],
+          "occluded": false,
+          "occlusion_ratio": 0.0
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_002_a1",
+          "label": "tighten_bolt",
+          "track_id": "left_hand",
+          "start_frame": 110,
+          "end_frame": 150,
+          "bbox": [0.31, 0.24, 0.61, 0.64]
+        },
+        {
+          "segment_id": "gt_002_a2",
+          "label": "tighten_bolt",
+          "track_id": "left_hand",
+          "start_frame": 150,
+          "end_frame": 195,
+          "bbox": [0.30, 0.25, 0.62, 0.65]
+        },
+        {
+          "segment_id": "gt_002_b",
+          "label": "inspect_housing",
+          "track_id": "left_hand",
+          "start_frame": 325,
+          "end_frame": 410,
+          "bbox": [0.28, 0.22, 0.58, 0.60]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_003_boundary_drift",
+      "fps": 24.0,
+      "duration_frames": 500,
+      "hard_cuts": [260],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "wet_lab_pipetting",
+        "occlusion_ratio": 0.12,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_07",
+        "batch_index": 3
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_003_a",
+          "label": "pipette_dispense",
+          "track_id": "right_hand",
+          "start_frame": 48,
+          "end_frame": 138,
+          "start_time": 2.0625,
+          "end_time": 5.75,
+          "bbox": [0.40, 0.30, 0.60, 0.66],
+          "occluded": false,
+          "occlusion_ratio": 0.08
+        },
+        {
+          "segment_id": "seg_003_b",
+          "label": "cap_vial",
+          "track_id": "right_hand",
+          "start_frame": 280,
+          "end_frame": 372,
+          "start_time": 11.6667,
+          "end_time": 15.5,
+          "bbox": [0.45, 0.34, 0.63, 0.68],
+          "occluded": false,
+          "occlusion_ratio": 0.05
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_003_a",
+          "label": "pipette_dispense",
+          "track_id": "right_hand",
+          "start_frame": 42,
+          "end_frame": 144,
+          "bbox": [0.39, 0.29, 0.61, 0.67]
+        },
+        {
+          "segment_id": "gt_003_b",
+          "label": "cap_vial",
+          "track_id": "right_hand",
+          "start_frame": 274,
+          "end_frame": 379,
+          "bbox": [0.44, 0.35, 0.62, 0.69]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_004_overlap_and_occlusion",
+      "fps": 30.0,
+      "duration_frames": 720,
+      "hard_cuts": [420],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "clinical_prep",
+        "occlusion_ratio": 0.36,
+        "has_heavy_occlusion": true,
+        "annotator_id": "ann_09",
+        "batch_index": 4
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_004_a",
+          "label": "syringe_draw",
+          "track_id": "right_hand",
+          "start_frame": 60,
+          "end_frame": 150,
+          "start_time": 2.0,
+          "end_time": 5.0,
+          "bbox": [0.38, 0.28, 0.62, 0.64],
+          "occluded": false,
+          "occlusion_ratio": 0.1
+        },
+        {
+          "segment_id": "seg_004_b_dup",
+          "label": "syringe_draw",
+          "track_id": "right_hand",
+          "start_frame": 62,
+          "end_frame": 149,
+          "start_time": 2.0667,
+          "end_time": 4.9667,
+          "bbox": [0.38, 0.28, 0.62, 0.64],
+          "occluded": false,
+          "occlusion_ratio": 0.1
+        },
+        {
+          "segment_id": "seg_004_c",
+          "label": "syringe_draw",
+          "track_id": "right_hand",
+          "start_frame": 160,
+          "end_frame": 230,
+          "start_time": 5.3333,
+          "end_time": 7.6667,
+          "bbox": [0.40, 0.30, 0.64, 0.66],
+          "occluded": true,
+          "occlusion_ratio": 0.42
+        },
+        {
+          "segment_id": "seg_004_d_micro",
+          "label": "wipe_port",
+          "track_id": "right_hand",
+          "start_frame": 260,
+          "end_frame": 264,
+          "start_time": 8.6667,
+          "end_time": 8.8,
+          "bbox": [0.35, 0.32, 0.55, 0.58],
+          "occluded": false,
+          "occlusion_ratio": 0.0
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_004_a",
+          "label": "syringe_draw",
+          "track_id": "right_hand",
+          "start_frame": 60,
+          "end_frame": 230,
+          "bbox": [0.39, 0.29, 0.63, 0.65]
+        },
+        {
+          "segment_id": "gt_004_b",
+          "label": "wipe_port",
+          "track_id": "right_hand",
+          "start_frame": 260,
+          "end_frame": 295,
+          "bbox": [0.35, 0.32, 0.55, 0.58]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_005_clean_occlusion_logged",
+      "fps": 30.0,
+      "duration_frames": 480,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "warehouse_logistics",
+        "occlusion_ratio": 0.31,
+        "has_heavy_occlusion": true,
+        "annotator_id": "ann_02",
+        "batch_index": 5
+      },
+      "occlusion_events": [
+        {
+          "start_frame": 140,
+          "end_frame": 152,
+          "reason": "forklift_mast_pass"
+        }
+      ],
+      "segments": [
+        {
+          "segment_id": "seg_005_a",
+          "label": "scan_parcel",
+          "track_id": "worker_01",
+          "start_frame": 50,
+          "end_frame": 140,
+          "start_time": 1.6667,
+          "end_time": 4.6667,
+          "bbox": [0.18, 0.25, 0.48, 0.80],
+          "occluded": true,
+          "occlusion_ratio": 0.32
+        },
+        {
+          "segment_id": "seg_005_b",
+          "label": "scan_parcel",
+          "track_id": "worker_01",
+          "start_frame": 152,
+          "end_frame": 250,
+          "start_time": 5.0667,
+          "end_time": 8.3333,
+          "bbox": [0.20, 0.24, 0.50, 0.81],
+          "occluded": false,
+          "occlusion_ratio": 0.05
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_005_a",
+          "label": "scan_parcel",
+          "track_id": "worker_01",
+          "start_frame": 50,
+          "end_frame": 140,
+          "bbox": [0.18, 0.25, 0.48, 0.80]
+        },
+        {
+          "segment_id": "gt_005_b",
+          "label": "scan_parcel",
+          "track_id": "worker_01",
+          "start_frame": 152,
+          "end_frame": 249,
+          "bbox": [0.20, 0.24, 0.50, 0.81]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_006_clean_assembly",
+      "fps": 30.0,
+      "duration_frames": 450,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "electronics_bench",
+        "occlusion_ratio": 0.04,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_04",
+        "batch_index": 6
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_006_a",
+          "label": "seat_connector",
+          "track_id": "both_hands",
+          "start_frame": 45,
+          "end_frame": 165,
+          "start_time": 1.5,
+          "end_time": 5.5,
+          "bbox": [0.33, 0.41, 0.61, 0.74]
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_006_a",
+          "label": "seat_connector",
+          "track_id": "both_hands",
+          "start_frame": 46,
+          "end_frame": 165,
+          "bbox": [0.34, 0.41, 0.61, 0.73]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_007_clean_rare_estop",
+      "fps": 60.0,
+      "duration_frames": 600,
+      "hard_cuts": [300],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "robotics_cell",
+        "occlusion_ratio": 0.02,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_01",
+        "batch_index": 7
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_007_a",
+          "label": "emergency_stop",
+          "track_id": "operator_hand",
+          "start_frame": 180,
+          "end_frame": 252,
+          "start_time": 3.0,
+          "end_time": 4.2,
+          "bbox": [0.55, 0.45, 0.72, 0.68]
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_007_a",
+          "label": "emergency_stop",
+          "track_id": "operator_hand",
+          "start_frame": 180,
+          "end_frame": 252,
+          "bbox": [0.55, 0.45, 0.72, 0.68]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_008_clean_retail",
+      "fps": 30.0,
+      "duration_frames": 360,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "retail_checkout",
+        "occlusion_ratio": 0.06,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_03",
+        "batch_index": 8
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_008_a",
+          "label": "bag_item",
+          "track_id": "cashier_right",
+          "start_frame": 60,
+          "end_frame": 180,
+          "start_time": 2.0,
+          "end_time": 6.0,
+          "bbox": [0.25, 0.30, 0.55, 0.70]
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_008_a",
+          "label": "bag_item",
+          "track_id": "cashier_right",
+          "start_frame": 60,
+          "end_frame": 181,
+          "bbox": [0.25, 0.30, 0.55, 0.70]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_009_clean_kitchen_2",
+      "fps": 30.0,
+      "duration_frames": 420,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "egocentric_kitchen",
+        "occlusion_ratio": 0.07,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_04",
+        "batch_index": 9
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_009_a",
+          "label": "pour_liquid",
+          "track_id": "right_hand",
+          "start_frame": 90,
+          "end_frame": 210,
+          "start_time": 3.0,
+          "end_time": 7.0,
+          "bbox": [0.38, 0.25, 0.65, 0.62]
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_009_a",
+          "label": "pour_liquid",
+          "track_id": "right_hand",
+          "start_frame": 90,
+          "end_frame": 210,
+          "bbox": [0.38, 0.25, 0.65, 0.62]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_010_clean_bench_2",
+      "fps": 30.0,
+      "duration_frames": 390,
+      "hard_cuts": [200],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "electronics_bench",
+        "occlusion_ratio": 0.10,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_02",
+        "batch_index": 10
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_010_a",
+          "label": "solder_joint",
+          "track_id": "right_hand",
+          "start_frame": 40,
+          "end_frame": 160,
+          "start_time": 1.3333,
+          "end_time": 5.3333,
+          "bbox": [0.40, 0.42, 0.68, 0.78]
+        }
+      ],
+      "ground_truth": [
+        {
+          "segment_id": "gt_010_a",
+          "label": "solder_joint",
+          "track_id": "right_hand",
+          "start_frame": 41,
+          "end_frame": 160,
+          "bbox": [0.40, 0.42, 0.68, 0.78]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_011_baseline_clean",
+      "fps": 30.0,
+      "duration_frames": 360,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "retail_checkout",
+        "occlusion_ratio": 0.03,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_03",
+        "batch_index": 11
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_011_a",
+          "label": "scan_item",
+          "track_id": "cashier_left",
+          "start_frame": 30,
+          "end_frame": 120,
+          "start_time": 1.0,
+          "end_time": 4.0,
+          "bbox": [0.22, 0.30, 0.48, 0.68]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_012_high_risk_cuts",
+      "fps": 30.0,
+      "duration_frames": 540,
+      "hard_cuts": [180, 360],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "workshop_assembly",
+        "occlusion_ratio": 0.11,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_05",
+        "batch_index": 12
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_012_a",
+          "label": "align_bracket",
+          "track_id": "left_hand",
+          "start_frame": 60,
+          "end_frame": 180,
+          "start_time": 2.0,
+          "end_time": 6.0,
+          "bbox": [0.30, 0.35, 0.58, 0.70]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_013_high_risk_occlusion",
+      "fps": 30.0,
+      "duration_frames": 480,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "warehouse_logistics",
+        "occlusion_ratio": 0.44,
+        "has_heavy_occlusion": true,
+        "annotator_id": "ann_06",
+        "batch_index": 13
+      },
+      "occlusion_events": [
+        {
+          "start_frame": 120,
+          "end_frame": 170,
+          "reason": "pallet_stack_cross"
+        },
+        {
+          "start_frame": 260,
+          "end_frame": 300,
+          "reason": "person_walk_through"
+        }
+      ],
+      "segments": [
+        {
+          "segment_id": "seg_013_a",
+          "label": "lift_crate",
+          "track_id": "worker_02",
+          "start_frame": 60,
+          "end_frame": 120,
+          "start_time": 2.0,
+          "end_time": 4.0,
+          "bbox": [0.15, 0.20, 0.45, 0.78],
+          "occluded": true,
+          "occlusion_ratio": 0.40
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_014_high_risk_rare_class",
+      "fps": 24.0,
+      "duration_frames": 480,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "wet_lab_pipetting",
+        "occlusion_ratio": 0.08,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_07",
+        "batch_index": 14
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_014_a",
+          "label": "pipette_dispense",
+          "track_id": "right_hand",
+          "start_frame": 72,
+          "end_frame": 168,
+          "start_time": 3.0,
+          "end_time": 7.0,
+          "bbox": [0.41, 0.30, 0.62, 0.66]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_015_baseline_clean_2",
+      "fps": 30.0,
+      "duration_frames": 360,
+      "hard_cuts": [],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "egocentric_kitchen",
+        "occlusion_ratio": 0.05,
+        "has_heavy_occlusion": false,
+        "annotator_id": "ann_04",
+        "batch_index": 15
+      },
+      "occlusion_events": [],
+      "segments": [
+        {
+          "segment_id": "seg_015_a",
+          "label": "stir_pot",
+          "track_id": "right_hand",
+          "start_frame": 45,
+          "end_frame": 165,
+          "start_time": 1.5,
+          "end_time": 5.5,
+          "bbox": [0.35, 0.30, 0.65, 0.68]
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_016_high_risk_multi",
+      "fps": 30.0,
+      "duration_frames": 600,
+      "hard_cuts": [270],
+      "rubric_version": "2.4.0",
+      "metadata": {
+        "domain": "clinical_prep",
+        "occlusion_ratio": 0.33,
+        "has_heavy_occlusion": true,
+        "annotator_id": "ann_09",
+        "batch_index": 16
+      },
+      "occlusion_events": [
+        {
+          "start_frame": 110,
+          "end_frame": 135,
+          "reason": "tray_lid_obstruction"
+        }
+      ],
+      "segments": [
+        {
+          "segment_id": "seg_016_a",
+          "label": "syringe_draw",
+          "track_id": "right_hand",
+          "start_frame": 60,
+          "end_frame": 110,
+          "start_time": 2.0,
+          "end_time": 3.6667,
+          "bbox": [0.39, 0.28, 0.63, 0.65],
+          "occluded": true,
+          "occlusion_ratio": 0.35
+        }
+      ]
+    }
+  ]
+}

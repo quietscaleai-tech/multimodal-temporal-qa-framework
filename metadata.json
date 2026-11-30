@@ -1,0 +1,6 @@
+{
+  "name": "Multimodal Temporal QA Framework",
+  "description": "Production-grade video event localization QA validator, risk-stratified batch sampler, and rubric change management workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
